@@ -165,6 +165,18 @@ command [options]... [arguments]...
   | 2>         | Redirect output error       | Send the stderr to a file              |
   | 2>&1       | Merge outputs stdout\|stderr | Merge the stderr and stdout to same flow |
   | &>         | Shortcut merge              | Redirect the stderr and stdout to overwrite a file |
+  | \|         | Pass-through                | Feed the output of a command to a next command |
+
+ * Examples:
+
+   ```
+   ls > file_list.txt
+   echo "Fernando Casado" >> name_list.txt
+   ls -absurd_option 2> error_list.txt
+   wc -l < name_list.txt
+   my_script.sh >/dev/null 2>&1
+   grep nologin /etc/passwd | wc -l
+   ``` 
 
 
 
