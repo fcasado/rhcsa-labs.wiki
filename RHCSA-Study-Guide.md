@@ -14,6 +14,14 @@
     For install instructions and reference see 
     [Virtual Machine Manager](https://virt-manager.org)
 
+## 0.2 - Install Red Hat Enterprise Linux 10
+
+   The first step is download the install iso to create your lab. There is some 
+   options to download from clones and original distro, to install the original you
+   can create a developer account in [Red Hat site](https://developer.redhat.com) and
+   download a trial version, or download [Rock Linux](https://rockylinux.org), 
+   download [AlmaLinux OS](https://almalinux.org) and etc.
+
 
 
 
