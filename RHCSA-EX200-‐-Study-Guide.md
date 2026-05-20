@@ -86,6 +86,15 @@
 
 ## 1.1 Access a shell prompt and issue commands with correct syntax
 
+   To access a shell prompt you need to login on you system as before via console (VMM)
+   or ssh (openssh-client, Putty)  and provide the username and host address.
+   Example from openssh-client:
+   ```
+   ssh username@host_address
+   ```
+
+### Essential Content
+
 * The standard syntax:
 
    Where to find it and how to know it? We have a tool called `man` - manual pages for the reference. 
