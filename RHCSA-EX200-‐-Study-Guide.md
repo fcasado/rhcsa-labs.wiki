@@ -160,13 +160,13 @@ command [options]... [arguments]...
   |  Operator  |  Function                   |   Description                          |
   |:----------:|:----------------------------|----------------------------------------|
   | >          | Redirect output             | Write the stdout in a file or replace an existing content file.                                                                |
-  | >>         | Attach output               |                                        |
-  | <          | Redirect input              |                                        |
-  | 2>         | Redirect output error       |                                        |
-  | 2>&1       | Merge outputs stdout\|stderr |                                        |
-  | &>         | Shortcut merge              |                                        |
+  | >>         | Attach output               | Append the stdout to the end of a file |
+  | <          | Redirect input              | Feed a command using the content of a file |
+  | 2>         | Redirect output error       | Send the stderr to a file              |
+  | 2>&1       | Merge outputs stdout\|stderr | Merge the stderr and stdout to same flow |
+  | &>         | Shortcut merge              | Redirect the stderr and stdout to overwrite a file |
 
-(Redirect output): Write the stdout in a file or replace an existing content file.
+
 
 
 
