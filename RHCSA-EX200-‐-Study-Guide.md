@@ -92,10 +92,11 @@
    ```
    ssh username@host_address
    ```
+   After login we can test some commands and make some fun.
 
 ### Essential Content
 
-* The standard syntax:
+* The standard commands syntax:
 
    Where to find it and how to know it? We have a tool called `man` - manual pages for the reference. 
    For the first command to run in a system I recommend start with this one:
