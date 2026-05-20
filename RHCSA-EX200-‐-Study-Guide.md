@@ -157,17 +157,18 @@ command [options]... [arguments]...
 
    Main redirection operators:
 
-  |  Operator  |  Function                   |   Description  |
-  |:----------:|:----------------------------|----------------|
-  | >          | Redirect output             |                |
-  | >>         | Attach output               |                |
-  | <          | Redirect input              |                |
-  | 2>         | Redirect output error       |                |
-  | 2>&1       | Merge outputs stdout|stderr |                |
-  | &>         | Shortcut merge              |                |
+  |  Operator  |  Function                   |   Description                          |
+  |:----------:|:----------------------------|----------------------------------------|
+  | >          | Redirect output             | Write the stdout in a file or replace  
+                                               an existing content file.              |
+  | >>         | Attach output               |                                        |
+  | <          | Redirect input              |                                        |
+  | 2>         | Redirect output error       |                                        |
+  | 2>&1       | Merge outputs stdout|stderr |                                        |
+  | &>         | Shortcut merge              |                                        |
 
-   - >  (Redirect output): Write the stdout in a file or replace an existing content file.
-   - >> (Attach output) : 
+(Redirect output): Write the stdout in a file or replace an existing content file.
+
 
 
 
