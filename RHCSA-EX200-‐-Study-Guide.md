@@ -151,13 +151,20 @@ command [options]... [arguments]...
    
    We have the follow channels:
 
-   - stdin  (0)  - Standard input, usually the keyboard.
-   - stdout (1)  - Standard output, shows the out of success command.
-   - stderr (2)  - Standard error, shows the error messages of system.
+    stdin  (0)  - Standard input, usually the keyboard.
+    stdout (1)  - Standard output, shows the out of success command.
+    stderr (2)  - Standard error, shows the error messages of system.
 
    Main redirection operators:
 
-
+  |  Operator  |  Function                   |   Description  |
+  |:----------:|:----------------------------|----------------|
+  | >          | Redirect output             |                |
+  | >>         | Attach output               |                |
+  | <          | Redirect input              |                |
+  | 2>         | Redirect output error       |                |
+  | 2>&1       | Merge outputs stdout|stderr |                |
+  | &>         | Shortcut merge              |                |
 
    - >  (Redirect output): Write the stdout in a file or replace an existing content file.
    - >> (Attach output) : 
