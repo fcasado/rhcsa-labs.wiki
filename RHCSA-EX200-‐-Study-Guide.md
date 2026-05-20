@@ -95,7 +95,9 @@
    ```
    Example: 
    ![man example:](https://github.com/fcasado/rhcsa-labs/blob/main/images/man.png)
-   Usually follow the below pattern with command followed by any option, if you see three dots after like bellow means
+
+
+   Usually the commands follow the below pattern with command followed by any option, if you see three dots after like bellow means
    it accept more than one option at same time
   
 ```
