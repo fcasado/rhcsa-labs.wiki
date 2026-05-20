@@ -21,6 +21,8 @@
    can create a developer account in [Red Hat site](https://developer.redhat.com) and
    download a trial version, or download [Rock Linux](https://rockylinux.org), 
    download [AlmaLinux OS](https://almalinux.org) and etc.
+   Example:
+   [Install Red Hat Enterprise Linux 10.1](https://youtu.be/Gp0TVTpjY-o)
 
 
 
