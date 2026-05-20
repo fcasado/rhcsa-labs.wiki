@@ -35,7 +35,7 @@
    command `virsh net-dhcp-leases default`.
 
    Example:
-   ```
+   ```bash
 [learner@tython ~]$  sudo virsh net-dhcp-leases default
 [sudo] password for learner: 
  Expiry Time           MAC address         Protocol   IP address           Hostname   Client ID or DUID
