@@ -159,8 +159,8 @@ command [options]... [arguments]...
 
   |  Operator  |  Function                   |   Description                          |
   |:----------:|:----------------------------|----------------------------------------|
-  | >          | Redirect output             | Write the stdout in a file or replace  
-                                               an existing content file.              |
+  | >          | Redirect output             | Write the stdout in a file or replace  |
+  |            |                             | an existing content file.              |
   | >>         | Attach output               |                                        |
   | <          | Redirect input              |                                        |
   | 2>         | Redirect output error       |                                        |
