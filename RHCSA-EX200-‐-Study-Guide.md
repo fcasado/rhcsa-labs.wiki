@@ -144,6 +144,23 @@ command [options]... [arguments]...
    ```
 
 
- 
+## 1.2 Use input-output redirection (>, >>, |, 2>, etc.)
+
+   In shell we can leverage the redirection to feed commands, files, logs and etc. This makes easy to
+   work with complex commands that can handle large amounts of data.
+   
+   We have the follow channels:
+
+   - stdin  (0)  - Standard input, usually the keyboard.
+   - stdout (1)  - Standard output, shows the out of success command.
+   - stderr (2)  - Standard error, shows the error messages of system.
+
+   Main redirection operators:
+
+
+
+   - >  (Redirect output): Write the stdout in a file or replace an existing content file.
+   - >> (Attach output) : 
+
 
 
