@@ -54,11 +54,11 @@
       during the installation process.
       Full first login example:
       ```
-[casadix@yeshua ~]$  ssh padawan@192.168.122.253
+[learner@tython ~]$   ssh padawan@192.168.122.253
 The authenticity of host '192.168.122.253 (192.168.122.253)' can't be established.
 ED25519 key fingerprint is: SHA256:9sABvEfN1jI+jcI4dIm4ykw5+/f3aH29JQJUqIu72bw
 This key is not known by any other names.
-Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Are you sure you want to continue connecting (yes/no/[fingerprint])? **yes**
 Warning: Permanently added '192.168.122.253' (ED25519) to the list of known hosts.
 padawan@192.168.122.253's password: 
 Register this system with Red Hat Insights: rhc connect
