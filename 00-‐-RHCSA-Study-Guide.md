@@ -25,7 +25,27 @@
    Example:
    * [Install Red Hat Enterprise Linux 10.1](https://youtu.be/Gp0TVTpjY-o)
 
+## 0.3 - Connection
 
+   To connect to newly installed system you can use the console connection 
+   provided in VMM just double clicking in the machine name will open the
+   console. You can connect via SSH using your hosting machine via Putty,
+   ssh, etc.
+   To find the IPv4 assigned to you new VM you can check from console after
+   login with `ip address` command or from the hosting machine use the 
+   command `virsh net-dhcp-leases default`.
+
+   Example:
+   ```
+[learner@tython ~]$  sudo virsh net-dhcp-leases default
+[sudo] password for learner: 
+ Expiry Time           MAC address         Protocol   IP address           Hostname   Client ID or DUID
+------------------------------------------------------------------------------------------------------------
+ 2026-05-20 12:43:22   52:54:00:63:75:c4   ipv4       192.168.122.253/24   -          01:52:54:00:63:75:c4
+
+[learner@tython ~]$  
+
+   ```
 
 
 [^1]: I'm not sure about it just making a polite guess here ;), hit me 
