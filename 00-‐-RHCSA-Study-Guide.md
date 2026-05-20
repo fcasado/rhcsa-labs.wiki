@@ -45,6 +45,13 @@
 [learner@tython ~]$  
 
    ```
+   To connect via ssh to above IPv4, assuming the user you create during the install process is `padawan`, use:
+   ```
+   ssh padawan@192.168.122.253
+   ```
+   *  In the first time you connect it will ask you if want to continue, it's because it add the fingerprint of
+      the new installed lab vm to your know_hosts. Just respond "yes"
+
 
 
 [^1]: I'm not sure about it just making a polite guess here ;), hit me 
